@@ -1,16 +1,22 @@
-# React + Vite
+# Battery Component
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A ideia aqui foi criar um componente React que se comporta como um componente Widget de uma dashboard de gerenciamento industrial. 
 
-Currently, two official plugins are available:
+Foi basicamente um desafio autoimposto para eu melhorar em alguns aspectos: 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Manipulação do DOM;
+- Loops;
+- Estruturas de código;
+- Escalabilidade do componente;
 
-## React Compiler
+## Primeiro Upgrade
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+O primeiro upgrade é um form para que as pessoas possam testar sem ter que abrir o código dele e alterar a chamada do código.
 
-## Expanding the ESLint configuration
+## Instruções:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Abra a url associada à esse repositório no Vercel;
+Preencha os campos de níveis baixos (low) e nível crítico (critical);
+Arraste a barra de progresso referente ao indicador de nível e veja se a bateria muda durante o arrastar;
+Divirta-se!
+

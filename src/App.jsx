@@ -1,4 +1,4 @@
-import { Battery } from "./Battery"
+import { Battery } from "./components/Battery"
 
 
 function App() {
