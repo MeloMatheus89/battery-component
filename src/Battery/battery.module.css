@@ -1,0 +1,28 @@
+.battery {
+  height: 100%;
+  width: 45%;
+  border: 2px solid #fff;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  flex-direction: column-reverse;
+  margin: 0;
+  padding: 0;
+}
+
+.level {
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column-reverse;
+  background-color: transparent;
+  width: 95%;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+}
+
+.bar {
+  width: 100%;
+  margin: 0;
+  padding: 2px;
+}
